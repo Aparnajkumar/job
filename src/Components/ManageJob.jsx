@@ -110,7 +110,7 @@ const getEditJobData=async()=>{
                         <input value={jobData?.salary} onChange={(e)=>setJobData({...jobData,salary:e.target.value})} type="text" placeholder='Ex:₹10,00,000/year' className='form-control mt-2' />
                     </div>
                     <div className="">
-                        <label htmlFor="">Job Title</label>
+                        <label htmlFor="">Description</label>
                         <textarea value={jobData?.description} onChange={(e)=>setJobData({...jobData,description:e.target.value})} type="text" placeholder='Short job description' className='form-control mt-2' />
                     </div>
 
